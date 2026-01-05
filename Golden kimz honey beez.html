@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOLDEN KIMZ HONEY BEES</title>
+
+<style>
+:root{
+  --bg:#07080b;
+  --text:#ffffff;
+  --muted:#cfcfcf;
+  --gold:#d6b45a;
+  --gold2:#f0d38a;
+  --line:rgba(255,255,255,.15);
+  --radius:18px;
+  --font:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:
+    radial-gradient(800px 400px at 20% 10%, rgba(214,180,90,.2), transparent 60%),
+    linear-gradient(#05060a, var(--bg));
+  color:var(--text);
+}
+
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+.container{
+  width:min(92%,1100px);
+  margin:auto;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  z-index:10;
+}
+.header-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 0;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand img{
+  width:44px;
+  height:44px;
+  border-radius:12px;
+  border:1px solid var(--line);
+}
+.brand span{
+  font-weight:700;
+  color:var(--gold2);
+  letter-spacing:.8px;
+  font-size:14px;
+}
+nav a{
+  margin-left:14px;
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:14px;
+  color:var(--muted);
+}
+nav a:hover{
+  background:rgba(255,255,255,.05);
+  color:#fff;
+}
+nav .cta{
+  border:1px solid var(--gold);
+  background:rgba(214,180,90,.15);
+  color:var(--gold2);
+}
+
+/* HERO */
+.hero{
+  padding:60px 0;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:30px;
+  align-items:center;
+}
+.badge{
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:999px;
+  border:1px solid var(--gold);
+  color:var(--gold2);
+  font-weight:700;
+  font-size:13px;
+  margin-bottom:14px;
+}
+h1{
+  font-size:clamp(32px,4vw,48px);
+  margin:0 0 14px;
+}
+.hero p{
+  color:var(--muted);
+  max-width:55ch;
+  line-height:1.6;
+}
+.buttons{
+  margin-top:20px;
+}
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  margin-right:10px;
+  font-weight:700;
+}
+.btn.primary{
+  border-color:var(--gold);
+  background:rgba(214,180,90,.2);
+  color:var(--gold2);
+}
+.product-img{
+  background:rgba(255,255,255,.05);
+  padding:18px;
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+}
+
+/* PRODUCT */
+section{
+  padding:60px 0;
+}
+.section-title{
+  font-size:28px;
+  margin-bottom:8px;
+}
+.section-sub{
+  color:var(--muted);
+  margin-bottom:30px;
+}
+
+.product-card{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:rgba(255,255,255,.05);
+  padding:20px;
+}
+/* Make product images smaller */
+.product-img img,
+.product-card img {
+  width: 50%;
+  margin: auto;
+}
+
+.product-info h3{
+  margin-top:0;
+}
+ul{
+  padding-left:18px;
+  color:var(--muted);
+}
+.price{
+  font-size:24px;
+  font-weight:900;
+  color:var(--gold2);
+  margin:16px 0;
+}
+.order{
+  margin-top:20px;
+  padding:16px;
+  border-radius:14px;
+  border:1px solid var(--gold);
+  background:rgba(214,180,90,.15);
+}
+.order a{
+  display:block;
+  text-align:center;
+  margin-top:10px;
+  padding:14px;
+  border-radius:999px;
+  font-weight:900;
+  background:rgba(214,180,90,.3);
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--line);
+  padding:30px 0;
+  text-align:center;
+  color:var(--muted);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-grid,
+  .product-card{
+    grid-template-columns:1fr;
+  }
+  nav span{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="Logo.jpeg" alt="Logo">
+      <span>GOLDEN KIMZ HONEY BEES</span>
+    </div>
+    <nav>
+      <a href="#product">Product</a>
+      <a href="#order" class="cta">Order</a>
+    </nav>
+  </div>
+</header>
+
+<section id="product">
+  <div class="container">
+    <h2 class="section-title">Our Product</h2>
+    <p class="section-sub">Single product. Maximum quality.</p>
+
+    <div class="product-card">
+      <img src="Honey.jpg" alt="Honey">
+
+      <div class="product-info">
+        <h3>Golden Kimz Signature Honey</h3>
+        <ul>
+          <li>Pure & natural</li>
+          <li>No added sugar</li>
+          <li>Perfect gift</li>
+        </ul>
+
+        <div class="price">25$</div>
+
+        <div id="order" class="order">
+          <strong>Order via WhatsApp</strong>
+          <a href="https://wa.me/96181640787" target="_blank">
+            Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© GOLDEN KIMZ HONEY BEES</p>
+</footer>
+
+</body>
+</html>
